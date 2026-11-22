@@ -1,0 +1,13 @@
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Existing workspace collections outside the initial document set
+Ai Builds/
+Ecosystem AI/
+Heather USB 2026/
+Incident Roports/
+Pastor Bill Sermons/
+Pathway Assessment/
+Pathway Medical/
